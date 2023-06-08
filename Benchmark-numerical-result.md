@@ -1,0 +1,1 @@
+Eric Taillard instances (permutation flow shop): ta001-ta120
