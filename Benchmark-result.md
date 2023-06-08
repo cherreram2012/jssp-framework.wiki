@@ -2,13 +2,13 @@
 | Instance | n | m | instances number | Proposed by |
 |----------|---|---|------------------|-------------|
 |car	|11	|5	|1	|J. Carlier. Ordonnancements a contraintes disjonctives,   R.A.I.R.O. Recherche operationelle. Operations Research 12, 333-351. 1978.|
-| |13	|4	|1	
-	12	5	1	
-	14	4	1	
-	10	6	1	
-	8	9	1	
-	7	7	1	
-	8	8	1	
+| |13	|4	|1	| |
+	||12	|5	|1|
+	||14	|4	|1	|
+	||10	|6	|1	|
+	||8	|9	|1	|
+	||7	|7	|1	|
+	||8	|8	|1	|
 hel	100	10	1	J. Heller. Some numerical experiments for an MxJ flow shop and its decision theoretical aspects. Operations Research 8, 178-184. 1960.
 	20	10	1	
 reC	20	5	3	C.R. Reeves. A genetic algorithm for flowshop sequencing. Computer Ops. Res. 22, 5-13. 1995.
