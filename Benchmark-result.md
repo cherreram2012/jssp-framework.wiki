@@ -1,7 +1,8 @@
 ## Summary of instances for permutation flow shop variant
-Instance | n | m | instances number |
-car	11	5	1	J. Carlier. Ordonnancements a contraintes disjonctives,   R.A.I.R.O. Recherche operationelle. Operations Research 12, 333-351. 1978.
-	13	4	1	
+| Instance | n | m | instances number | Proposed by |
+|----------|---|---|------------------|-------------|
+|car	|11	|5	|1	J. Carlier. Ordonnancements a contraintes disjonctives,   R.A.I.R.O. Recherche operationelle. Operations Research 12, 333-351. 1978.|
+| |13	|4	|1	
 	12	5	1	
 	14	4	1	
 	10	6	1	
