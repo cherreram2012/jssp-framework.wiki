@@ -254,7 +254,15 @@ hel01 | 100 | 10 | --- | --- | 518 | 518
 hel02 | 20 | 10 | --- | --- | 139 | 139
 
 # Flexible Job Shop instances
-### Chamber & Barnes instances 
+### Brandimarte instances: [] 
+
+### Hurink instances: [] (vdata).
+
+### Hurink instances: [] (edata).
+
+### Hurink instances: [] (rdata).
+
+### Chamber & Barnes instances: []
 Instance | N | M | LB | UB | Best-known| SSP-3M
 -- | -- | -- | -- | -- | -- | --
 mt10x | 10 | 11 | 655 | 918 | 941 | 918
@@ -278,3 +286,5 @@ seti5xy | 15 | 17 | 955 | 1136 | 1136 | ---  
 seti5xyz | 15 | 18 | 955 | 1125 | 1125 | 1147
 seti5c12 | 15 | 16 | 1027 | 1174 | 1193 | 1212
 seti5cc | 15 | 17 | 955 | 1136 | 1136 | --- 
+
+### Dauzère-Pérès and Paulli instances
