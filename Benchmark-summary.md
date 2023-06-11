@@ -6,7 +6,7 @@
 | ft  | 6 | 6 | 1 | H. Fisher and G.L.   Thompson. Probabilistic learning combinations of local job shop scheduling   rules. Prentice Hall. Englewood Cliffs, New Jersey, 225-251, Industrial
 |     | 10 | 10 | 1
 |     | 20 | 5 | 1
-|     | la | 10 | 5 | 5 | S. Lawrence. Resource   constrained Project scheduling: an experimental investigation of heuristic   scheduling techniques (supplement).   Graduate School of Industrial Administration, Carnegie-Mellon University,   Pittsburgh, Pennsylvania, 1984.
+| la  | 10 | 5 | 5 | S. Lawrence. Resource   constrained Project scheduling: an experimental investigation of heuristic   scheduling techniques (supplement).   Graduate School of Industrial Administration, Carnegie-Mellon University,   Pittsburgh, Pennsylvania, 1984.
 |     | 15 | 5 | 5
 |     | 20 | 5 | 5
 |     | 10 | 10 | 5
@@ -19,15 +19,15 @@
 |     | 20 | 15 | 5
 |     | 50 | 10 | 5
 |     | 50 | 10 | 5
-| ta | 15 | 15 | 10 | E. D. Taillard.   Benchmarks for basic scheduling problems. European Journal of Operational   Research, 64, 278-285, 1993.
-|    | 20 | 15 | 10
-|    | 20 | 20 | 10
-|    | 30 | 15 | 10
-|    | 30 | 20 | 10
-|    | 50 | 15 | 10
-|    | 50 | 20 | 10
-|    | 100 | 20 | 10
-|yn | 20 | 20 | 4 | T. Yamada and R. Nakano. A   genetic algorithm applicable to large-scale job-shop instances. R. Manner, B.   Manderick (eds.), Parallel instance solving from nature 2, North-Holland,   Amsterdam, 281-290, 1992.
+| ta  | 15 | 15 | 10 | E. D. Taillard.   Benchmarks for basic scheduling problems. European Journal of Operational   Research, 64, 278-285, 1993.
+|     | 20 | 15 | 10
+|     | 20 | 20 | 10
+|     | 30 | 15 | 10
+|     | 30 | 20 | 10
+|     | 50 | 15 | 10
+|     | 50 | 20 | 10
+|     | 100 | 20 | 10
+| yn  | 20 | 20 | 4 | T. Yamada and R. Nakano. A   genetic algorithm applicable to large-scale job-shop instances. R. Manner, B.   Manderick (eds.), Parallel instance solving from nature 2, North-Holland,   Amsterdam, 281-290, 1992.
 
 
 ## Summary of instances for Permutation Flow Shop variant
