@@ -153,7 +153,7 @@ ta120 | 500 | 20 | 26315 | 26457 | ? | 27491
 ### J. Heller instances: [hel01-hel02]
 Instance | N | M | CI | CS | Best known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
-hel01 | 100 | 10 | --- | | 
-hel02 | 20 | 10 | --- |  | | 
+hel01 | 100 | 10 | --- | --- | 518
+hel02 | 20 | 10 | --- | --- | 139 
 
 ## Flexible Job Shop instances
