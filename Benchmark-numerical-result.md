@@ -1,3 +1,4 @@
+## Job Shop instances
 ### Fisher & Thompson instances (job shop): ft06, ft10, ft20
 
 | Instance | N | M | CI | CS | Best known | SSP-3M
@@ -14,4 +15,7 @@
 | yn3 | 20 | 20 | 859 | 892 | ? | 923
 | yn4 | 20 | 20 | 929 | 968 | ? | 1012
 
+## Flow Shop instances
 ### Eric Taillard instances (permutation flow shop): ta001-ta120
+
+## Flexible Job Shop instances
