@@ -18,7 +18,7 @@
 |	|30	|15	|3	|
 |	|50	|10	|3	|
 |	|75	|20	|3	|
-|[ta](https://github.com/cherreram2012/jssp-framework/wiki/Benchmark-results#fisher--thompson-instances-ft06-ft10-ft20)|20	|5	|10	|E. D. Taillard. Benchmarks for basic scheduling problems. European Journal of Operational Research, 64, 278-285, 1993.|
+|[ta](https://github.com/cherreram2012/jssp-framework/wiki/Benchmark-results#eric-taillard-instances-ta001-ta120)|20	|5	|10	|E. D. Taillard. Benchmarks for basic scheduling problems. European Journal of Operational Research, 64, 278-285, 1993.|
 |	|20	|10	|10	|
 |	|20	|20	|10	|
 |	|50	|5	|10	|
