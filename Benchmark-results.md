@@ -1,4 +1,4 @@
-## Job Shop instances
+# Job Shop instances
 ### Fisher & Thompson instances: [ft06, ft10, ft20]
 
 | Instance | N | M | CI | CS | Best known | SSP-3M
@@ -24,7 +24,21 @@ abz7 | 20 | 15 | 656 | 656 | ? | 683
 abz8 | 20 | 15 | 648 | 667 | ? | 694
 abz9 | 20 | 15 | 678 | 678 | ?| 712
 
-## Permutation Flow Shop instances
+### Applegate & Cook instances: [orb1-orb10]
+Instance | N | M | CI | CS | Best known | SSP-3M
+-- | -- | -- | -- | -- | -- | -- |
+orb1 | 10 | 10 | 1059 | 1059 | ? | *1059
+orb2 | 10 | 10 | 888 | 888 | ? | 889
+orb3 | 10 | 10 | 1005 | 1005 | ? | 1020
+orb4 | 10 | 10 | 1005 | 1005 | ? | 1011
+orb5 | 10 | 10 | 887 | 887 | ? | 889
+orb6 | 10 | 10 | 1010 | 1010 | ? | 1013
+orb7 | 10 | 10 | 397 | 397 | ? | *397
+orb8 | 10 | 10 | 899 | 899 | ? | 908
+orb9 | 10 | 10 | 934 | 934 | ? | *934
+orb10 | 10 | 10 | 944 | 944 | ? | *944
+
+# Permutation Flow Shop instances
 ### Eric Taillard instances: [ta001-ta120]
 Instance | N | M | CI | CS | Best known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
@@ -149,11 +163,11 @@ ta118 | 500 | 20 | 26429 | 26560 | ? | 27743
 ta119 | 500 | 20 | 25891 | 26005 | ? | 27216
 ta120 | 500 | 20 | 26315 | 26457 | ? | 27491
 
-## Generalized Flow Shop instances
+# Generalized Flow Shop instances
 ### J. Heller instances: [hel01-hel02]
 Instance | N | M | CI | CS | Best known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 hel01 | 100 | 10 | --- | --- | 518 | 518
 hel02 | 20 | 10 | --- | --- | 139 | 139
 
-## Flexible Job Shop instances
+# Flexible Job Shop instances
