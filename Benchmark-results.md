@@ -15,14 +15,14 @@ la40 | 15 | 15 | 1222 | --- | 1228 | 1229 | 1233 | 1225 | 1228 | *1222 | 1234 | 
 
 ### Fisher & Thompson instances: [ft06, ft10, ft20]
 
-| Instance | N | M | LB | UB | Best known | SSP-3M
+| Instance | N | M | LB | UB | Best-known | SSP-3M
 | -- | -- | -- | -- | -- | -- | -- 
 | ft06 | 6 | 6 | 55 | 55 | *55 | *55  
 | ft10 | 10 | 10 | 930 | 930 | 930 | 936 
 | ft20 | 20 | 5 | 1165 | 1165 | *1165 | *1165
 
 ### Yamada & Nakano instances: [yn1-yn4]
-|Instance | N | M | LB | UB | Best known | SSP-3M
+|Instance | N | M | LB | UB | Best-known | SSP-3M
 | -- | -- | -- | -- | -- | -- | -- |
 | yn1 | 20 | 20 | 854 | 884 | ? | 935
 | yn2 | 20 | 20 | 870 | 904 | ? | 958
@@ -30,7 +30,7 @@ la40 | 15 | 15 | 1222 | --- | 1228 | 1229 | 1233 | 1225 | 1228 | *1222 | 1234 | 
 | yn4 | 20 | 20 | 929 | 968 | ? | 1012
 
 ### Adams-Balas-Zawack instances: [abz5-abz9]
-Instance | N | M | LB | UB | Best known | SSP-3M
+Instance | N | M | LB | UB | Best-known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 abz5 | 10 | 10 | 1234 | 1234 | ? | 1238
 abz6 | 10 | 10 | 943 | 943 | ? | 947
@@ -39,7 +39,7 @@ abz8 | 20 | 15 | 648 | 667 | ? | 694
 abz9 | 20 | 15 | 678 | 678 | ?| 712
 
 ### Applegate & Cook instances: [orb1-orb10]
-Instance | N | M | LB | UB | Best known | SSP-3M
+Instance | N | M | LB | UB | Best-known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 orb1 | 10 | 10 | 1059 | 1059 | ? | *1059
 orb2 | 10 | 10 | 888 | 888 | ? | 889
@@ -53,7 +53,7 @@ orb9 | 10 | 10 | 934 | 934 | ? | *934
 orb10 | 10 | 10 | 944 | 944 | ? | *944
 
 ### Storer-Wu-Vaccari instances: [swv1-swv20]
-Instance | N | M | LB | UB | Best known | SSP-3M
+Instance | N | M | LB | UB | Best-known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 swv01 | 20 | 10 | 1407 | 1407 | ? | 1489
 swv02 | 20 | 10 | 1475 | 1475 | ? | 1545
@@ -78,7 +78,7 @@ swv20 | 50 | 10 | 2823 | 2823 | ? | *2823
 
 ### Lawrence instances: [la01-la40]
 
-Instance | N | M | LB | UB | Best known | SSP-3M
+Instance | N | M | LB | UB | Best-known | SSP-3M
 -- | -- | -- | -- | -- | -- | --
 la01 | 10 | 5 | --- | --- | *666 | *666
 la02 | 10 | 5 | --- | --- | *655 | *655
@@ -123,7 +123,7 @@ la40 | 15 | 15 | 1222 | --- | 1235 | 1241
 
 # Permutation Flow Shop instances
 ### Eric Taillard instances: [ta001-ta120]
-Instance | N | M | LB | UB | Best known | SSP-3M
+Instance | N | M | LB | UB | Best-known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 ta001 | 20 | 5 | 1232 | 1278 | 1278 | 1278
 ta002 | 20 | 5 | 1290 | 1359 | 1359 | 1359
@@ -248,10 +248,33 @@ ta120 | 500 | 20 | 26315 | 26457 | ? | 27491
 
 # Generalized Flow Shop instances
 ### J. Heller instances: [hel01-hel02]
-Instance | N | M | LB | UB | Best known | SSP-3M
+Instance | N | M | LB | UB | Best-known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 hel01 | 100 | 10 | --- | --- | 518 | 518
 hel02 | 20 | 10 | --- | --- | 139 | 139
 
 # Flexible Job Shop instances
 ### Chamber & Barnes instances 
+Instance | N | M | LB | UB | Best-known| SSP-3M
+-- | -- | -- | -- | -- | -- | --
+mt10x | 10 | 11 | 655 | 918 | 941 | 918
+mt10xx | 10 | 12 | 655 | 918 | 941 | 943
+mt10xxx | 10 | 13 | 655 | 918 | 929 | 918
+mt10xy | 10 | 12 | 655 | 905 | 915 | 908
+mt10xyz | 10 | 13 | 655 | 847 | 858 | 868
+mt10c1 | 10 | 11 | 655 | 927 | 927 | 937
+mt10cc | 10 | 12 | 655 | 910 | 919 | 919
+setb4x | 15 | 11 | 846 | 925 | 950 | 951
+setb4xx | 15 | 12 | 846 | 925 | 938 | 925
+setb4xxx | 15 | 13 | 846 | 925 | 950 | 942
+setb4xy | 15 | 12 | 845 | 916 | 921 | 937
+setb4xyz | 15 | 13 | 838 | 905 | 910 | 921
+setb4c9 | 15 | 11 | 857 | 914 | 914 | 947
+setb4cc | 15 | 12 | 857 | 909 | 917 | 935
+seti5x | 15 | 16 | 955 | 1201 | 1232 | 1252
+seti5xx | 15 | 17 | 955 | 1199 | 1226 |  
+seti5xxx | 15 | 18 | 955 | 1197 | 1199 |  
+seti5xy | 15 | 17 | 955 | 1136 | 1136 |  
+seti5xyz | 15 | 18 | 955 | 1125 | 1125 | 1147
+seti5c12 | 15 | 16 | 1027 | 1174 | 1193 | 1212
+seti5cc | 15 | 17 | 955 | 1136 | 1136 |  
