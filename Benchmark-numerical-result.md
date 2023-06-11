@@ -15,7 +15,7 @@
 | yn3 | 20 | 20 | 859 | 892 | ? | 923
 | yn4 | 20 | 20 | 929 | 968 | ? | 1012
 
-## Flow Shop instances
+## Permutation Flow Shop instances
 ### Eric Taillard instances (permutation flow shop): ta001-ta120
 
 ## Flexible Job Shop instances
