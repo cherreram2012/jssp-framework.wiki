@@ -1,7 +1,7 @@
 # Job Shop instances
 ### Results for ten high-difficulty instances of the job-shop problem.
 Instance | N | M | LB | UB | Yamad | Nowi | Dell | Aarts | Matt | Appl | Laar | Mats | Adams | Bruck | SSP-3M
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 abz7 | 20 | 15 | 655 | --- | 665 | --- | 667 | 668 | 672 | 668 | --- | --- | 710 | --- | 683
 abz8 | 20 | 15 | 638 | --- | 675 | --- | 678 | 670 | 683 | 687 | --- | --- | 716 | --- | 694
 abz9 | 20 | 15 | 656 | --- | 686 | --- | 692 | 691 | 703 | 707 | --- | --- | 735 | --- | 712
