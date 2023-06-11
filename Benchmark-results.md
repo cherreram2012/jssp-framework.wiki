@@ -15,7 +15,7 @@
 | yn3 | 20 | 20 | 859 | 892 | ? | 923
 | yn4 | 20 | 20 | 929 | 968 | ? | 1012
 
-### Adams-Balas-Zawack benchmark instances (job shop): abz5-abz9
+### Adams-Balas-Zawack benchmark instances. Type: job shop [abz5-abz9]
 Instance | N | M | CI | CS | Best known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 abz5 | 10 | 10 | 1234 | 1234 | ? | 1238
@@ -26,7 +26,7 @@ abz9 | 20 | 15 | 678 | 678 | ?| 712
 
 
 ## Permutation Flow Shop instances
-### Eric Taillard instances (permutation flow shop): ta001-ta120
+### Eric Taillard instances. Type: Permutation flow shop [ta001-ta120]
 Instance | N | M | CI | CS | Best known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 ta001 | 20 | 5 | 1232 | 1278 | 1278 | 1278
