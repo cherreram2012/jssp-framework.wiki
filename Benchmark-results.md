@@ -1,5 +1,5 @@
 ## Job Shop instances
-### Fisher & Thompson instances. Type: job shop [ft06, ft10, ft20]
+### Fisher & Thompson instances: [ft06, ft10, ft20]
 
 | Instance | N | M | CI | CS | Best known | SSP-3M
 | -- | -- | -- | -- | -- | -- | -- 
@@ -7,7 +7,7 @@
 | ft10 | 10 | 10 | 930 | 930 | 930 | 936 
 | ft20 | 20 | 5 | 1165 | 1165 | *1165 | *1165
 
-### Yamada & Nakano instances (job shop): yn1-yn4
+### Yamada & Nakano instances: [yn1-yn4]
 |Instance | N | M | CI | CS | Best known | SSP-3M
 | -- | -- | -- | -- | -- | -- | -- |
 | yn1 | 20 | 20 | 854 | 884 | ? | 935
@@ -15,7 +15,7 @@
 | yn3 | 20 | 20 | 859 | 892 | ? | 923
 | yn4 | 20 | 20 | 929 | 968 | ? | 1012
 
-### Adams-Balas-Zawack benchmark instances. Type: job shop [abz5-abz9]
+### Adams-Balas-Zawack instances: [abz5-abz9]
 Instance | N | M | CI | CS | Best known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 abz5 | 10 | 10 | 1234 | 1234 | ? | 1238
@@ -24,9 +24,8 @@ abz7 | 20 | 15 | 656 | 656 | ? | 683
 abz8 | 20 | 15 | 648 | 667 | ? | 694
 abz9 | 20 | 15 | 678 | 678 | ?| 712
 
-
 ## Permutation Flow Shop instances
-### Eric Taillard instances. Type: Permutation flow shop [ta001-ta120]
+### Eric Taillard instances: [ta001-ta120]
 Instance | N | M | CI | CS | Best known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 ta001 | 20 | 5 | 1232 | 1278 | 1278 | 1278
@@ -149,5 +148,12 @@ ta117 | 500 | 20 | 26300 | 26389 | ? | 27370
 ta118 | 500 | 20 | 26429 | 26560 | ? | 27743
 ta119 | 500 | 20 | 25891 | 26005 | ? | 27216
 ta120 | 500 | 20 | 26315 | 26457 | ? | 27491
+
+## Generalized Flow Shop instances
+### J. Heller instances: [hel01-hel02]
+Instance | N | M | CI | CS | Best known | SSP-3M
+-- | -- | -- | -- | -- | -- | -- |
+hel01 | 100 | 10 | --- | | 
+hel02 | 20 | 10 | --- |  | | 
 
 ## Flexible Job Shop instances
