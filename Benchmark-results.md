@@ -1,5 +1,5 @@
 ## Job Shop instances
-### Fisher & Thompson instances (job shop): ft06, ft10, ft20
+### Fisher & Thompson instances. Type: job shop [ft06, ft10, ft20]
 
 | Instance | N | M | CI | CS | Best known | SSP-3M
 | -- | -- | -- | -- | -- | -- | -- 
