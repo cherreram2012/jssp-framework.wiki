@@ -255,12 +255,38 @@ hel02 | 20 | 10 | --- | --- | 139 | 139
 
 # Flexible Job Shop instances
 ### Brandimarte instances: [] 
+Instance | N | M | LB | UB | Best-known | SSP-3M
+-- | -- | -- | -- | -- | -- | -- |
+mk01 |  |  |  |  |  |  |
+mk02 |  |  |  |  |  |  
+mk03 |  |  |  |  |  |  
+mk04 |  |  |  |  |  |  
+mk05 |  |  |  |  |  |  
+mk06 |  |  |  |  |  |  
+mk07 |  |  |  |  |  |  
+mk08 |  |  |  |  |  |  
+mk09 |  |  |  |  |  |  
+mk10 |  |  |  |  |  |  
+mk11 |  |  |  |  |  |  
+mk12 |  |  |  |  |  |  
+mk13 |  |  |  |  |  |  
+mk14 |  |  |  |  |  |  
+mk15 |  |  |  |  |  |  
 
 ### Hurink instances: [] (vdata).
+Instance | N | M | LB | UB | Best-known | SSP-3M
+-- | -- | -- | -- | -- | -- | -- |
+  |  |  |  |  |  
 
 ### Hurink instances: [] (edata).
+Instance | N | M | LB | UB | Best-known | SSP-3M
+-- | -- | -- | -- | -- | -- | -- |
+
 
 ### Hurink instances: [] (rdata).
+Instance | N | M | LB | UB | Best-known | SSP-3M
+-- | -- | -- | -- | -- | -- | -- |
+
 
 ### Chamber & Barnes instances: []
 Instance | N | M | LB | UB | Best-known| SSP-3M
