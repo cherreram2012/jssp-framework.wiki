@@ -259,7 +259,7 @@ hel01 | 100 | 10 | --- | --- | 518 | 518
 hel02 | 20 | 10 | --- | --- | 139 | 139
 
 # Flexible Job Shop instances
-### Brandimarte instances: [] 
+### Brandimarte instances: [mk01-mk15] 
 Instance | N | M | LB | UB | Best-known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 mk01 | 10 | 6 | 36 | --- | 40 | 40
@@ -278,7 +278,7 @@ mk13 | 30 | 10 | 353 | --- | 430 | 434
 mk14 | 30 | 15 | 334 | --- | 694* | 694*
 mk15 | 30 | 15 | 283 | --- | 341 | 367
 
-### Hurink instances: [] (vdata).
+### Hurink instances: [mt06, mt10, mt20, abz5-abz9, car1-car8, orb1-orb10, la01-la40] (vdata).
 Instance | N | M | LB | UB | Best-known | SSP-3M
 -- | -- | -- | -- | -- | -- | -- |
 mt06  | 6 | 6 | 47* | 47*| 47* | 47*
@@ -383,7 +383,7 @@ seti5xyz | 15 | 18 | 955 | 1125 | 1125 | 1147
 seti5c12 | 15 | 16 | 1027 | 1174 | 1193 | 1212
 seti5cc | 15 | 17 | 955 | 1136 | 1136 | 1157
 
-### Dauzère-Pérès and Paulli instances
+### Dauzère-Pérès and Paulli instances: [01a-18a]
 Instance | N | M | LB | UB | Best-known| SSP-3M
 -- | -- | -- | -- | -- | -- | --
 01a | 10 | 5 | 2505 | 2518 | --- | 2540
